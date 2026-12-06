@@ -18,7 +18,7 @@
     "jose": "6.2.19"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/aws-lambda": "8.10.164",
     "@types/node": "26.6.11",
     "esbuild": "0.28.2",
